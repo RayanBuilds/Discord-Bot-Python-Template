@@ -1,0 +1,9 @@
+{
+  "success": "#2ECC71",
+  "error": "#E74C3C",
+  "warning": "#F39C12",
+  "info": "#3498DB",
+  "primary": "#5865F2",
+  "secondary": "#99AAB5",
+  "loading": "#95A5A6"
+}

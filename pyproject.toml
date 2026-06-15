@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "discord-bot-base-py"
+version = "1.0.0"
+description = "A professional, extensible, beginner-friendly Discord bot framework"
+authors = ["YourName <your.email@example.com>"]
+readme = "README.md"
+packages = [{ include = "discord_bot_base_py" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+discord-py = "^2.3.0"
+pydantic = "^2.0.0"
+rich = "^13.0.0"
+aiosqlite = "^0.19.0"
+python-dotenv = "^1.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

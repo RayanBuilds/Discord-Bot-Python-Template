@@ -1,0 +1,10 @@
+{
+  "name": "Core",
+  "id": "core",
+  "version": "1.0.0",
+  "description": "Built-in core commands for the bot framework",
+  "author": "discord-bot-base-py",
+  "requires": [],
+  "min_discord_py": "2.3.0",
+  "enabled": true
+}

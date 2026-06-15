@@ -1,0 +1,10 @@
+{
+  "name": "Moderation",
+  "id": "moderation",
+  "version": "1.0.0",
+  "description": "Moderation commands: ban, kick, mute, warn, purge",
+  "author": "discord-bot-base-py",
+  "requires": [],
+  "min_discord_py": "2.3.0",
+  "enabled": false
+}

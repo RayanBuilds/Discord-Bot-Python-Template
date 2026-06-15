@@ -1,0 +1,5 @@
+{
+  "type": "sqlite",
+  "path": "data/bot.db",
+  "pool_size": 5
+}

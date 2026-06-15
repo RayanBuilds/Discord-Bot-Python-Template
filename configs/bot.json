@@ -1,0 +1,14 @@
+{
+  "token_env": "DISCORD_TOKEN",
+  "prefix": "!",
+  "status": {
+    "type": "watching",
+    "text": "{guilds} servers | {prefix}help"
+  },
+  "owners": [],
+  "version": "1.0.0",
+  "invite_permissions": 8,
+  "sync_commands": true,
+  "debug_guilds": [],
+  "debug": false
+}

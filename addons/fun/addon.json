@@ -1,0 +1,10 @@
+{
+  "name": "Fun",
+  "id": "fun",
+  "version": "1.0.0",
+  "description": "Fun commands: roll dice, 8ball, meme generator",
+  "author": "discord-bot-base-py",
+  "requires": [],
+  "min_discord_py": "2.3.0",
+  "enabled": false
+}

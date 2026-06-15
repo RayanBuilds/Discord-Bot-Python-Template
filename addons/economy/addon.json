@@ -1,0 +1,10 @@
+{
+  "name": "Economy",
+  "id": "economy",
+  "version": "1.0.0",
+  "description": "Economy system with balance, daily rewards, payments, and leaderboard",
+  "author": "discord-bot-base-py",
+  "requires": [],
+  "min_discord_py": "2.3.0",
+  "enabled": false
+}
